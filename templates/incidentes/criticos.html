@@ -1,0 +1,40 @@
+{% extends "dashboard.html" %}
+
+{% block dashboard_content %}
+  <!-- ══════════ CRÍTICOS ══════════ -->
+  <div> <!-- Quitamos el ID y el hidden porque ahora es una página independiente -->
+    <div class="flex items-center gap-2 mb-1">
+      <div class="w-2.5 h-2.5 rounded-full bg-red-600"></div>
+      <div class="text-[18px] font-semibold text-navy">Incidentes críticos</div>
+    </div>
+    <div class="text-[13px] text-steel mb-5">Requieren atención inmediata</div>
+    
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <table class="w-full border-collapse text-[13px]">
+        <thead>
+          <tr class="bg-red-50">
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">ID</th>
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">Título</th>
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">Prioridad</th>
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">Asignado</th>
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">Fecha</th>
+            <th class="text-left px-3 py-2 text-red-700 font-medium text-[11px] uppercase tracking-wide">Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-2.5 text-steel text-[12px]">#0037</td>
+            <td class="px-3 py-2.5 text-navy font-medium">Caída del servidor de producción</td>
+            <td class="px-3 py-2.5"><span class="bg-red-100 text-red-700 text-[11px] font-medium px-2.5 py-0.5 rounded-full">P1</span></td>
+            <td class="px-3 py-2.5 text-slate-600">Carlos M.</td>
+            <td class="px-3 py-2.5 text-slate-400 text-[12px]">23 abr 2026</td>
+            <td class="px-3 py-2.5">
+                <button class="bg-[#2F4156] text-white border-none rounded-lg px-3 py-1 text-[11px] cursor-pointer hover:bg-[#567C8D] transition-colors">Ver</button>
+            </td>
+          </tr>
+          <!-- Repite los demás <tr> aquí -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% load cotton %}
+
+{% block layout %}
+<div class="flex h-screen w-full bg-gray-100"> <!-- h-screen y w-full para ocupar todo el visor -->
+    
+    <!-- Sidebar con ancho fijo (ej. w-64) -->
+    <c-sidebar /> 
+
+    <!-- ESTA ES LA CLAVE: Añadimos 'flex-1' para que tome todo el ancho restante -->
+    <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
+        
+        <!-- Navbar arriba si lo tienes -->
+        
+
+        <!-- Zona de datos dinámicos -->
+        <main class="flex-1 overflow-y-auto p-8">
+            <div class="max-w-7xl mx-auto"> <!-- Opcional: Centra y limita el ancho máximo para que no se vea infinito en monitores ultra-wide -->
+                {% block dashboard_content %}
+                    <h1 class="text-2xl font-bold">Panel de Control</h1>
+                {% endblock %}
+            </div>
+        </main>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "dashboard.html" %}
+
+{% block dashboard_content %}
+  <!-- ══════════ PENDIENTES ══════════ -->
+  <div> <!-- Quitamos id="page-pendientes" y la clase "hidden" -->
+    <div class="flex items-center gap-2 mb-1">
+      <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
+      <div class="text-[18px] font-semibold text-navy">Pendientes</div>
+    </div>
+    <div class="text-[13px] text-steel mb-5">Incidentes en espera de asignación o revisión</div>
+    
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <table class="w-full border-collapse text-[13px]">
+        <thead>
+          <tr class="bg-yellow-50">
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">ID</th>
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">Título</th>
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">Categoría</th>
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">Reportado por</th>
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">Fecha</th>
+            <th class="text-left px-3 py-2 text-yellow-800 font-medium text-[11px] uppercase tracking-wide">Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Fila de ejemplo con hover -->
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-2.5 text-steel text-[12px]">#0035</td>
+            <td class="px-3 py-2.5 text-navy font-medium">Lentitud en dashboard de clientes</td>
+            <td class="px-3 py-2.5"><span class="bg-cream text-steel text-[11px] font-medium px-2.5 py-0.5 rounded-full">Rendimiento</span></td>
+            <td class="px-3 py-2.5 text-slate-600">Usuario web</td>
+            <td class="px-3 py-2.5 text-slate-400 text-[12px]">21 abr 2026</td>
+            <td class="px-3 py-2.5">
+                <button class="bg-steel text-white border-none rounded-lg px-3 py-1 text-[11px] cursor-pointer hover:bg-navy transition-colors">Asignar</button>
+            </td>
+          </tr>
+          <!-- ... Repite las demás filas eliminando el ID innecesario ... -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}

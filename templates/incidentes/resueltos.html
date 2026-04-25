@@ -1,0 +1,38 @@
+{% extends "dashboard.html" %}
+
+{% block dashboard_content %}
+  <!-- ══════════ RESUELTOS ══════════ -->
+  <div>
+    <div class="flex items-center gap-2 mb-1">
+      <div class="w-2.5 h-2.5 rounded-full bg-green-600"></div>
+      <div class="text-[18px] font-semibold text-navy">Resueltos</div>
+    </div>
+    <div class="text-[13px] text-steel mb-5">Incidentes cerrados correctamente</div>
+    
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <table class="w-full border-collapse text-[13px]">
+        <thead>
+          <tr class="bg-green-50">
+            <th class="text-left px-3 py-2 text-green-800 font-medium text-[11px] uppercase tracking-wide">ID</th>
+            <th class="text-left px-3 py-2 text-green-800 font-medium text-[11px] uppercase tracking-wide">Título</th>
+            <th class="text-left px-3 py-2 text-green-800 font-medium text-[11px] uppercase tracking-wide">Resuelto por</th>
+            <th class="text-left px-3 py-2 text-green-800 font-medium text-[11px] uppercase tracking-wide">Duración</th>
+            <th class="text-left px-3 py-2 text-green-800 font-medium text-[11px] uppercase tracking-wide">Fecha cierre</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-2.5 text-steel text-[12px]">#0026</td>
+            <td class="px-3 py-2.5 text-navy font-medium">Fallo en backup nocturno</td>
+            <td class="px-3 py-2.5 text-slate-600">Luis R.</td>
+            <td class="px-3 py-2.5">
+              <span class="bg-green-100 text-green-700 text-[11px] font-medium px-2.5 py-0.5 rounded-full">3h 20m</span>
+            </td>
+            <td class="px-3 py-2.5 text-slate-400 text-[12px]">20 abr 2026</td>
+          </tr>
+          <!-- ... Repite las filas restantes ... -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}

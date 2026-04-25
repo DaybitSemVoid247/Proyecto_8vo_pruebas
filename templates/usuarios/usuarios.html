@@ -1,0 +1,100 @@
+{% extends "dashboard.html" %}
+
+{% block dashboard_content %}
+  <!-- ══════════ GESTIÓN DE USUARIOS ══════════ -->
+  <div>
+    <div class="flex items-center justify-between mb-5">
+      <div>
+        <div class="flex items-center gap-2 mb-1">
+          <div class="w-2.5 h-2.5 rounded-full bg-indigo-500"></div>
+          <div class="text-[18px] font-semibold text-navy">Gestión de Usuarios</div>
+        </div>
+        <div class="text-[13px] text-steel">Administra los accesos y roles del sistema</div>
+      </div>
+      
+      <!-- Botón opcional para agregar -->
+      <button class="bg-navy text-white text-[12px] px-4 py-2 rounded-xl hover:bg-steel transition-all shadow-sm">
+        + Nuevo Usuario
+      </button>
+    </div>
+    
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <table class="w-full border-collapse text-[13px]">
+        <thead>
+          <tr class="bg-slate-50">
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Usuario</th>
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Correo Electrónico</th>
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Rol</th>
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Estado</th>
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Última Conexión</th>
+            <th class="text-left px-3 py-2 text-steel font-medium text-[11px] uppercase tracking-wide">Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Usuario 1 -->
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-mist flex items-center justify-center text-navy font-bold text-[11px]">CM</div>
+              <div class="text-navy font-medium">Carlos Mendoza</div>
+            </td>
+            <td class="px-3 py-3 text-steel">c.mendoza@empresa.com</td>
+            <td class="px-3 py-3">
+              <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">Administrador</span>
+            </td>
+            <td class="px-3 py-3">
+              <div class="flex items-center gap-1.5 text-green-600 font-medium text-[12px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Activo
+              </div>
+            </td>
+            <td class="px-3 py-3 text-slate-400 text-[12px]">Hoy, 10:45 AM</td>
+            <td class="px-3 py-3">
+              <button class="text-navy hover:text-steel font-semibold transition-colors">Editar</button>
+            </td>
+          </tr>
+
+          <!-- Usuario 2 -->
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-cream flex items-center justify-center text-steel font-bold text-[11px]">AL</div>
+              <div class="text-navy font-medium">Ana López</div>
+            </td>
+            <td class="px-3 py-3 text-steel">a.lopez@empresa.com</td>
+            <td class="px-3 py-3">
+              <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">Soporte Técnico</span>
+            </td>
+            <td class="px-3 py-3">
+              <div class="flex items-center gap-1.5 text-green-600 font-medium text-[12px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Activo
+              </div>
+            </td>
+            <td class="px-3 py-3 text-slate-400 text-[12px]">Ayer, 04:20 PM</td>
+            <td class="px-3 py-3">
+              <button class="text-navy hover:text-steel font-semibold transition-colors">Editar</button>
+            </td>
+          </tr>
+
+          <!-- Usuario 3 -->
+          <tr class="hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold text-[11px]">JP</div>
+              <div class="text-navy font-medium">Jorge Peña</div>
+            </td>
+            <td class="px-3 py-3 text-steel">j.pena@empresa.com</td>
+            <td class="px-3 py-3">
+              <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">Analista</span>
+            </td>
+            <td class="px-3 py-3">
+              <div class="flex items-center gap-1.5 text-slate-400 font-medium text-[12px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span> Inactivo
+              </div>
+            </td>
+            <td class="px-3 py-3 text-slate-400 text-[12px]">15 abr 2026</td>
+            <td class="px-3 py-3">
+              <button class="text-navy hover:text-steel font-semibold transition-colors">Editar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}

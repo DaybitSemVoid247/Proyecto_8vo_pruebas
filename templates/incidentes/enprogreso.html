@@ -1,0 +1,37 @@
+{% extends "dashboard.html" %}
+
+{% block dashboard_content %}
+  <div> 
+    <div class="flex items-center gap-2 mb-1">
+      <div class="w-2.5 h-2.5 rounded-full bg-sky-500"></div>
+      <div class="text-[18px] font-semibold text-navy">En progreso</div>
+    </div>
+    <div class="text-[13px] text-steel mb-5">Incidentes actualmente en seguimiento</div>
+    
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <table class="w-full border-collapse text-[13px]">
+        <thead>
+          <tr class="bg-sky-50">
+            <th class="text-left px-3 py-2 text-sky-700 font-medium text-[11px] uppercase tracking-wide">ID</th>
+            <th class="text-left px-3 py-2 text-sky-700 font-medium text-[11px] uppercase tracking-wide">Título</th>
+            <th class="text-left px-3 py-2 text-sky-700 font-medium text-[11px] uppercase tracking-wide">Responsable</th>
+            <th class="text-left px-3 py-2 text-sky-700 font-medium text-[11px] uppercase tracking-wide">Inicio</th>
+            <th class="text-left px-3 py-2 text-sky-700 font-medium text-[11px] uppercase tracking-wide">Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+            <td class="px-3 py-2.5 text-steel text-[12px]">#0036</td>
+            <td class="px-3 py-2.5 text-navy font-medium">Error en pasarela de pagos</td>
+            <td class="px-3 py-2.5 text-slate-600">Ana L.</td>
+            <td class="px-3 py-2.5 text-slate-400 text-[12px]">22 abr</td>
+            <td class="px-3 py-2.5">
+                <button class="bg-navy text-white border-none rounded-lg px-3 py-1 text-[11px] cursor-pointer hover:bg-steel transition-colors">Ver</button>
+            </td>
+          </tr>
+          <!-- Repite el mismo formato para el resto de tus filas -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endblock %}
